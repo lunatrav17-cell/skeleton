@@ -1,0 +1,151 @@
+===================================================
+ПАРСЕР SEOZAL (v154 Modular) [ АНАЛИЗ ROBOTS.TXT ]
+===================================================
+
+Отчет сгенерирован для: https://atlasesthetics.ru/
+
+[ ЭВРИСТИЧЕСКИЙ АНАЛИЗ ]
+⚠️ ОШИБКА СИНТАКСИСА: Использование Clean-param для Googlebot или всех ботов (*). Эта директива поддерживается только Яндексом!
+ℹ️ ПРИМЕЧАНИЕ (SEO): Файл robots.txt не адаптирован под все популярные поисковые системы (отсутствуют выделенные секции User-agent для Yandex и/или Googlebot). Рекомендуется разделять правила, так как боты по-разному обрабатывают директивы.
+
+[ ИСХОДНЫЙ КОД ROBOTS.TXT ]
+
+User-agent: *
+
+Disallow: /bitrix/
+Allow: /bitrix/js/
+Allow: /bitrix/css/
+Allow: /bitrix/cache/js/
+Allow: /bitrix/cache/css/
+
+Disallow: /search/
+Allow: /search/map.php
+Disallow: /club/search/
+Disallow: /club/group/search/
+Disallow: /club/forum/search/
+Disallow: /communication/forum/search/
+Disallow: /communication/blog/search.php
+Disallow: /club/gallery/tags/
+Disallow: /examples/my-components/
+Disallow: /examples/download/download_private/
+Disallow: /auth/
+Disallow: /auth.php
+Disallow: /personal/
+Disallow: /communication/forum/user/
+Disallow: /e-store/paid/detail.php
+Disallow: /e-store/affiliates/
+Disallow: /club/$
+Disallow: /club/messages/
+Disallow: /club/log/
+Disallow: /content/board/my/
+Disallow: /content/links/my/
+Disallow: /*/search/
+Allow: /local/components/stom/search/templates/.default/script.js
+Disallow: /*PAGE_NAME=search
+Disallow: /*PAGE_NAME=user_post
+Disallow: /*PAGE_NAME=detail_slide_show
+Disallow: /*/slide_show/
+Disallow: /*/gallery/*order=*
+
+Disallow: /*?print=
+Disallow: /*&print=
+Disallow: /*register=yes
+Disallow: /*forgot_password=yes
+Disallow: /*change_password=yes
+Disallow: /*login=yes
+Disallow: /*logout=yes
+Disallow: /*auth=yes
+Disallow: /*action=ADD_TO_COMPARE_LIST
+Disallow: /*action=DELETE_FROM_COMPARE_LIST
+Disallow: /*action=ADD2BASKET
+Disallow: /*action=BUY
+Disallow: /*print_course=Y
+Disallow: /*bitrix_*=
+Disallow: /*backurl=*
+Disallow: /*BACKURL=*
+Disallow: /*back_url=*
+Disallow: /*BACK_URL=*
+Disallow: /*back_url_admin=*
+Disallow: /*index.php$
+Disallow: /*?search=
+Disallow: /*&search=
+
+Disallow: /*/?napravlenie=
+Disallow: /*PAGEN*PAGEN*
+Disallow: /*SIZEN_12=18$
+Disallow: /*SIZEN_14=18$
+
+Clean-param: sphrase_id&erid&calltouch_tm&etext&yadiscount&yprqee&ybaip
+
+Sitemap: https://atlasesthetics.ru/sitemap.xml
+
+
+===================================================
+[ ИДЕАЛЬНЫЙ / ЭТАЛОННЫЙ ROBOTS.TXT ДЛЯ ВАШЕЙ CMS: 1C-Bitrix ]
+===================================================
+Скопируйте этот код и замените им текущий файл robots.txt. В нем устранены все конфликты директив.
+
+User-agent: *
+Disallow: /bitrix/
+Disallow: /auth/
+Disallow: /personal/
+Disallow: /*?*sphrase_id=
+Disallow: /*&*sphrase_id=
+Disallow: /*?*erid=
+Disallow: /*&*erid=
+Disallow: /*?*calltouch_tm=
+Disallow: /*&*calltouch_tm=
+Disallow: /*?*etext=
+Disallow: /*&*etext=
+Disallow: /*?*yadiscount=
+Disallow: /*&*yadiscount=
+Disallow: /*?*yprqee=
+Disallow: /*&*yprqee=
+Disallow: /*?*ybaip=
+Disallow: /*&*ybaip=
+Allow: /bitrix/components/
+Allow: /bitrix/cache/
+Allow: /bitrix/js/
+Allow: /bitrix/templates/
+Allow: /bitrix/panel/
+
+User-agent: Yandex
+Disallow: /bitrix/
+Disallow: /auth/
+Disallow: /personal/
+Disallow: /search/
+Disallow: /*?*
+Allow: /bitrix/components/
+Allow: /bitrix/cache/
+Allow: /bitrix/js/
+Allow: /bitrix/templates/
+Allow: /bitrix/panel/
+Allow: /*?page=
+Allow: /*&page=
+Clean-param: sphrase_id&erid&calltouch_tm&etext&yadiscount&yprqee&ybaip
+
+User-agent: Googlebot
+Disallow: /bitrix/
+Disallow: /auth/
+Disallow: /personal/
+Disallow: /*?*sphrase_id=
+Disallow: /*&*sphrase_id=
+Disallow: /*?*erid=
+Disallow: /*&*erid=
+Disallow: /*?*calltouch_tm=
+Disallow: /*&*calltouch_tm=
+Disallow: /*?*etext=
+Disallow: /*&*etext=
+Disallow: /*?*yadiscount=
+Disallow: /*&*yadiscount=
+Disallow: /*?*yprqee=
+Disallow: /*&*yprqee=
+Disallow: /*?*ybaip=
+Disallow: /*&*ybaip=
+Allow: /bitrix/components/
+Allow: /bitrix/cache/
+Allow: /bitrix/js/
+Allow: /bitrix/templates/
+Allow: /bitrix/panel/
+
+Sitemap: https://atlasesthetics.ru/sitemap.xml
